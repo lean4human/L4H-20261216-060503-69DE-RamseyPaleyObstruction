@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "首个 j 为一，阶数二十七，k 为六。",
+      "clause": "full-claim",
+      "conclusion": "存在该阶数的无副本锦标赛等价于所述拉姆齐下界，不限定见证必须采用某组域坐标。",
+      "definitions": "k 由三的奇次幂减三再整除四得到，模四余数始终为三。",
+      "dependencies": "单射保证内点不同，较小阶数也可取诱导子锦标赛。",
+      "hypotheses": "原图有两点，同向弧的数目比 k 多二，弧标签互异。",
+      "nonvacuity": "首例中八条平行弧要求八个中点，构造至多提供七个。",
+      "quantifiers": "每个正整数 j 都须给出一个避开该图的锦标赛。",
+      "scope_and_credit": "Ai、Shi、Yuster 第六节以 Paley 锦标赛证明存在性。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "262d15e8ddac80777bb79e68e3044ca4caf1bcd49c45353d593e0ae0daf249b1",
+  "repository": "lean4human/L4H-20261216-060503-69DE-RamseyPaleyObstruction",
+  "reviewer_operation": "site-review-Z5ZkDFNriVRV4dn9MoHg3xJJyFQDkcUOZxC79vjcXRk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "https://arxiv.org/pdf/2612.22807v1 Section 6, Paley tournament lower bound。第 11 页第六节。每个有序点对的中点数最多比 k 多一，所需内点数却比 k 多二。该反例给出所述下界。 现有有限域二次特征计数可用于构造，但完整陈述还要求对所有指定阶数排除单射细分。",
+  "source_digest": "de39c95adbc07f5d77fcc8c78084f2199c4c3fe38a2e0fd254398e76f17cfa56",
+  "target_id": "proposition"
+}
