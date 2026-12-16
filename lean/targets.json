@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-060503-69DE-RamseyPaleyObstruction",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "37501f3e8f436bef96c94125704616ac13e12f0b1b504b34c3ac52f3847768c4",
+      "source": {
+        "revision": "812edc4750b056340da97767e8c14a2dc73bce88",
+        "path": "README.md",
+        "sha256": "de39c95adbc07f5d77fcc8c78084f2199c4c3fe38a2e0fd254398e76f17cfa56",
+        "authors": [
+          "Jiangdong Ai",
+          "Yongtang Shi",
+          "Raphael Yuster"
+        ],
+        "locator": "Section 6, Paley tournament lower bound",
+        "prior_credit": "Ai, Shi and Yuster state the result and give its context in the cited edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $j$, write $3^{2j+1}=4k+3$. Some tournament of order $4k+3$ avoids the one-subdivision of the two-vertex digraph with $k+2$ parallel arcs in the same direction.",
+          "title": "A Paley tournament obstruction for subdivided parallel arcs",
+          "value": "The obstruction gives the asymptotic lower factor for the universal bound."
+        },
+        "zh": {
+          "statement": "对每个正整数 $j$，写 $3^{2j+1}=4k+3$。存在一个阶数为 $4k+3$ 的锦标赛，不包含由两个顶点及同向的 $k+2$ 条平行弧组成的有向图的一次细分图。",
+          "title": "平行弧细分图的 Paley 锦标赛障碍",
+          "value": "该障碍给出普适上界所需的渐近下界系数。"
+        }
+      }
+    }
+  }
 }
